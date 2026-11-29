@@ -500,10 +500,10 @@
         "season_id": 39075,
         "previous_matchday_id": "8022551",
         "current_matchday_id": "8032046",
-        "next_matchday_id": null,
+        "next_matchday_id": "8050417",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8022551",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8032046",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050417"
     },
     "major_league_score": {
         "name": "Major League Score",
@@ -533,10 +533,10 @@
         "season_id": 39180,
         "previous_matchday_id": "8045762",
         "current_matchday_id": "8045763",
-        "next_matchday_id": "8050186",
+        "next_matchday_id": "8050230",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8045762",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8045763",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050186"
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050230"
     },
     "copa_chile": {
         "name": "Copa Chile",
@@ -1523,10 +1523,10 @@
         "season_id": 39342,
         "previous_matchday_id": "8019079",
         "current_matchday_id": "8019080",
-        "next_matchday_id": null,
+        "next_matchday_id": "8050368",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8019079",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8019080",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050368"
     },
     "sergipano": {
         "name": "Sergipano",
@@ -2183,10 +2183,10 @@
         "season_id": 39241,
         "previous_matchday_id": "7972407",
         "current_matchday_id": "7972408",
-        "next_matchday_id": null,
+        "next_matchday_id": "8050280",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7972407",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7972408",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050280"
     },
     "taça_da_liga": {
         "name": "Taça Da Liga",

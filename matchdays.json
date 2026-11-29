@@ -146,12 +146,12 @@
         "name": "Ligue 2",
         "competition_id": 29,
         "season_id": 39246,
-        "previous_matchday_id": "7966210",
-        "current_matchday_id": "7966211",
-        "next_matchday_id": "7966212",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966210",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966211",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966212"
+        "previous_matchday_id": "7966211",
+        "current_matchday_id": "7966212",
+        "next_matchday_id": "7966213",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966211",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966212",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966213"
     },
     "primera_b_nacional": {
         "name": "Primera B Nacional",
@@ -159,10 +159,10 @@
         "season_id": 39057,
         "previous_matchday_id": "8036752",
         "current_matchday_id": "8036753",
-        "next_matchday_id": null,
+        "next_matchday_id": "8049955",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8036752",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8036753",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8049955"
     },
     "ledman_ligapro": {
         "name": "Ledman LigaPro",
@@ -533,10 +533,10 @@
         "season_id": 39180,
         "previous_matchday_id": "8045762",
         "current_matchday_id": "8045763",
-        "next_matchday_id": null,
+        "next_matchday_id": "8050186",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8045762",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8045763",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050186"
     },
     "copa_chile": {
         "name": "Copa Chile",
@@ -2115,12 +2115,12 @@
         "name": "Campeonato de Portugal",
         "competition_id": 2698,
         "season_id": 39330,
-        "previous_matchday_id": "7990467",
-        "current_matchday_id": "7990468",
-        "next_matchday_id": "7990469",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7990467",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7990468",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7990469"
+        "previous_matchday_id": "7990468",
+        "current_matchday_id": "7990469",
+        "next_matchday_id": "7990470",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7990468",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7990469",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7990470"
     },
     "mineiro": {
         "name": "Mineiro",

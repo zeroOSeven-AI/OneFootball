@@ -12,14 +12,14 @@
     },
     "bundesliga": {
         "name": "Bundesliga",
-        "competition_id": 26,
-        "season_id": 39297,
-        "previous_matchday_id": "7974249",
-        "current_matchday_id": "7974250",
-        "next_matchday_id": "7974251",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7974249",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7974250",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7974251"
+        "competition_id": 1,
+        "season_id": 39285,
+        "previous_matchday_id": "7977451",
+        "current_matchday_id": "7977452",
+        "next_matchday_id": "7977453",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977451",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977452",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977453"
     },
     "serie_a": {
         "name": "Serie A",
@@ -159,10 +159,10 @@
         "season_id": 39057,
         "previous_matchday_id": "8049955",
         "current_matchday_id": "8049956",
-        "next_matchday_id": null,
+        "next_matchday_id": "8054352",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8049955",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8049956",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8054352"
     },
     "ledman_ligapro": {
         "name": "Ledman LigaPro",
@@ -1092,12 +1092,12 @@
         "name": "Peru Liga 1",
         "competition_id": 176,
         "season_id": 39189,
-        "previous_matchday_id": "8046841",
-        "current_matchday_id": "8046842",
-        "next_matchday_id": "8046843",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8046841",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8046842",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8046843"
+        "previous_matchday_id": "8046842",
+        "current_matchday_id": "8046843",
+        "next_matchday_id": "8046844",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8046842",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8046843",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8046844"
     },
     "regionalliga_west": {
         "name": "Regionalliga West",
@@ -1380,10 +1380,10 @@
         "season_id": 39248,
         "previous_matchday_id": "8032840",
         "current_matchday_id": "8032841",
-        "next_matchday_id": null,
+        "next_matchday_id": "8054368",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8032840",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8032841",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8054368"
     },
     "regionalliga_bayern": {
         "name": "Regionalliga Bayern",

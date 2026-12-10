@@ -544,10 +544,10 @@
         "season_id": 38829,
         "previous_matchday_id": "8047804",
         "current_matchday_id": "8047805",
-        "next_matchday_id": null,
+        "next_matchday_id": "8056503",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8047804",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8047805",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8056503"
     },
     "super_league": {
         "name": "Super League",
@@ -2458,10 +2458,10 @@
         "season_id": 39266,
         "previous_matchday_id": "8013557",
         "current_matchday_id": "8034102",
-        "next_matchday_id": null,
+        "next_matchday_id": "8056416",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8013557",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8034102",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8056416"
     },
     "dbu_pokalen": {
         "name": "DBU Pokalen",
@@ -2577,12 +2577,12 @@
         "name": "Copa Colombia",
         "competition_id": 168,
         "season_id": 39205,
-        "previous_matchday_id": "8036241",
-        "current_matchday_id": "8036242",
-        "next_matchday_id": null,
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8036241",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8036242",
-        "next_mixer_url": null
+        "previous_matchday_id": "8036242",
+        "current_matchday_id": "8056455",
+        "next_matchday_id": "8056456",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8036242",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8056455",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8056456"
     },
     "uefa_youth_league": {
         "name": "UEFA Youth League",

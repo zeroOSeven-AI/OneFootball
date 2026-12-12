@@ -542,12 +542,12 @@
         "name": "Copa Chile",
         "competition_id": 171,
         "season_id": 38829,
-        "previous_matchday_id": "8047804",
-        "current_matchday_id": "8047805",
-        "next_matchday_id": "8056503",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8047804",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8047805",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8056503"
+        "previous_matchday_id": "8047805",
+        "current_matchday_id": "8056503",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8047805",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8056503",
+        "next_mixer_url": null
     },
     "super_league": {
         "name": "Super League",
@@ -663,12 +663,12 @@
         "name": "Egyptian Premier League",
         "competition_id": 2732,
         "season_id": 39100,
-        "previous_matchday_id": "7994028",
-        "current_matchday_id": "7994029",
-        "next_matchday_id": "7994030",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7994028",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7994029",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7994030"
+        "previous_matchday_id": "7994029",
+        "current_matchday_id": "7994030",
+        "next_matchday_id": "7994031",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7994029",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7994030",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7994031"
     },
     "division_1a": {
         "name": "Division 1A",
@@ -828,12 +828,12 @@
         "name": "CAF Champions League",
         "competition_id": 210,
         "season_id": 39046,
-        "previous_matchday_id": "8033355",
-        "current_matchday_id": "8033356",
-        "next_matchday_id": "8033357",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033355",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033356",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033357"
+        "previous_matchday_id": "8033356",
+        "current_matchday_id": "8033357",
+        "next_matchday_id": "8033358",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033356",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033357",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033358"
     },
     "fifa_women's_world_cup": {
         "name": "FIFA Women's World Cup",
@@ -1378,12 +1378,12 @@
         "name": "Torneo Guardianes",
         "competition_id": 89,
         "season_id": 39248,
-        "previous_matchday_id": "8032841",
-        "current_matchday_id": "8054368",
-        "next_matchday_id": "8054369",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8032841",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8054368",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8054369"
+        "previous_matchday_id": "8054368",
+        "current_matchday_id": "8054369",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8054368",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8054369",
+        "next_mixer_url": null
     },
     "regionalliga_bayern": {
         "name": "Regionalliga Bayern",
@@ -1455,12 +1455,12 @@
         "name": "Liga MX Femenil",
         "competition_id": 2733,
         "season_id": 39282,
-        "previous_matchday_id": "8033300",
-        "current_matchday_id": "8033301",
-        "next_matchday_id": "8033302",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033300",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033301",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033302"
+        "previous_matchday_id": "8033301",
+        "current_matchday_id": "8033302",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033301",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033302",
+        "next_mixer_url": null
     },
     "botola": {
         "name": "Botola",

@@ -289,12 +289,12 @@
         "name": "Türkiye Kupasi",
         "competition_id": 78,
         "season_id": 39369,
-        "previous_matchday_id": "8024915",
-        "current_matchday_id": "8036595",
-        "next_matchday_id": "8052986",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8024915",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8036595",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8052986"
+        "previous_matchday_id": "8036595",
+        "current_matchday_id": "8052986",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8036595",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8052986",
+        "next_mixer_url": null
     },
     "conmebol_world_cup_qualifying": {
         "name": "CONMEBOL World Cup Qualifying",
@@ -718,12 +718,12 @@
         "name": "League One",
         "competition_id": 42,
         "season_id": 39304,
-        "previous_matchday_id": "7973758",
-        "current_matchday_id": "7973759",
-        "next_matchday_id": "7973760",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973758",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973759",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973760"
+        "previous_matchday_id": "7973759",
+        "current_matchday_id": "7973760",
+        "next_matchday_id": "7973761",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973759",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973760",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973761"
     },
     "meistriliiga": {
         "name": "Meistriliiga",
@@ -1488,12 +1488,12 @@
         "name": "League Two",
         "competition_id": 43,
         "season_id": 39303,
-        "previous_matchday_id": "7973804",
-        "current_matchday_id": "7973805",
-        "next_matchday_id": "7973806",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973804",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973805",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973806"
+        "previous_matchday_id": "7973805",
+        "current_matchday_id": "7973806",
+        "next_matchday_id": "7973807",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973805",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973806",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973807"
     },
     "a_lyga": {
         "name": "A Lyga",
@@ -1752,12 +1752,12 @@
         "name": "National League",
         "competition_id": 97,
         "season_id": 39334,
-        "previous_matchday_id": "7981526",
-        "current_matchday_id": "7981527",
-        "next_matchday_id": "7981528",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7981526",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7981527",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7981528"
+        "previous_matchday_id": "7981527",
+        "current_matchday_id": "7981528",
+        "next_matchday_id": "7981529",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7981527",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7981528",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7981529"
     },
     "supercoppa_italiana": {
         "name": "Supercoppa Italiana",
@@ -2370,10 +2370,10 @@
         "season_id": 39263,
         "previous_matchday_id": "8007668",
         "current_matchday_id": "8035119",
-        "next_matchday_id": null,
+        "next_matchday_id": "8058748",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8007668",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8035119",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8058748"
     },
     "coppa_italia": {
         "name": "Coppa Italia",
@@ -2467,12 +2467,12 @@
         "name": "DBU Pokalen",
         "competition_id": 182,
         "season_id": 39322,
-        "previous_matchday_id": "8033883",
-        "current_matchday_id": "8033884",
-        "next_matchday_id": null,
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033883",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8033884",
-        "next_mixer_url": null
+        "previous_matchday_id": "8059677",
+        "current_matchday_id": "8059678",
+        "next_matchday_id": "8059679",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8059677",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8059678",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8059679"
     },
     "knvb_beker": {
         "name": "KNVB Beker",
@@ -2522,23 +2522,23 @@
         "name": "EFL Trophy",
         "competition_id": 143,
         "season_id": 39299,
-        "previous_matchday_id": "7994557",
-        "current_matchday_id": "8048178",
-        "next_matchday_id": null,
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7994557",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8048178",
-        "next_mixer_url": null
+        "previous_matchday_id": "8048178",
+        "current_matchday_id": "8057849",
+        "next_matchday_id": "8057850",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8048178",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8057849",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8057850"
     },
     "greek_cup": {
         "name": "Greek Cup",
         "competition_id": 126,
         "season_id": 39107,
-        "previous_matchday_id": "8002552",
-        "current_matchday_id": "8002553",
-        "next_matchday_id": "8052053",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8002552",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8002553",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8052053"
+        "previous_matchday_id": "8002553",
+        "current_matchday_id": "8052053",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8002553",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8052053",
+        "next_mixer_url": null
     },
     "beker_van_belgië": {
         "name": "Beker van België",
@@ -2588,12 +2588,12 @@
         "name": "UEFA Youth League",
         "competition_id": 189,
         "season_id": 39080,
-        "previous_matchday_id": "8005777",
-        "current_matchday_id": "8005778",
-        "next_matchday_id": null,
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8005777",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8005778",
-        "next_mixer_url": null
+        "previous_matchday_id": "8057040",
+        "current_matchday_id": "8057041",
+        "next_matchday_id": "8057042",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8057040",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8057041",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8057042"
     },
     "öfb-cup": {
         "name": "ÖFB-Cup",

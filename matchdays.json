@@ -256,11 +256,11 @@
         "name": "Coupe de France",
         "competition_id": 33,
         "season_id": 39139,
-        "previous_matchday_id": "7919191",
-        "current_matchday_id": "7919192",
+        "previous_matchday_id": "8042969",
+        "current_matchday_id": "8050909",
         "next_matchday_id": null,
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7919191",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7919192",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8042969",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050909",
         "next_mixer_url": null
     },
     "copa_argentina": {
@@ -1257,12 +1257,12 @@
         "name": "Saudi Professional League",
         "competition_id": 111,
         "season_id": 39355,
-        "previous_matchday_id": "7988724",
-        "current_matchday_id": "7988725",
-        "next_matchday_id": "7988726",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988724",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988725",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988726"
+        "previous_matchday_id": "7988725",
+        "current_matchday_id": "7988726",
+        "next_matchday_id": "7988727",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988725",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988726",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988727"
     },
     "canadian_premier_league": {
         "name": "Canadian Premier League",

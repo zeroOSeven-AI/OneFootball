@@ -1081,12 +1081,12 @@
         "name": "Liga de Fútbol de Primera División",
         "competition_id": 2716,
         "season_id": 39273,
-        "previous_matchday_id": "7966737",
-        "current_matchday_id": "7966738",
-        "next_matchday_id": "7966739",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966737",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966738",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966739"
+        "previous_matchday_id": "7966738",
+        "current_matchday_id": "7966739",
+        "next_matchday_id": "8053413",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966738",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966739",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8053413"
     },
     "peru_liga_1": {
         "name": "Peru Liga 1",
@@ -1138,10 +1138,10 @@
         "season_id": 39326,
         "previous_matchday_id": "7969125",
         "current_matchday_id": "7969126",
-        "next_matchday_id": null,
+        "next_matchday_id": "8062447",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7969125",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7969126",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8062447"
     },
     "primera_división_apertura": {
         "name": "Primera División Apertura",
@@ -1400,12 +1400,12 @@
         "name": "UAE Arabian Gulf League",
         "competition_id": 157,
         "season_id": 39279,
-        "previous_matchday_id": "8019415",
-        "current_matchday_id": "8019416",
-        "next_matchday_id": "8019417",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8019415",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8019416",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8019417"
+        "previous_matchday_id": "8019416",
+        "current_matchday_id": "8019417",
+        "next_matchday_id": "8019418",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8019416",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8019417",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8019418"
     },
     "leagues_cup": {
         "name": "Leagues Cup",

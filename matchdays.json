@@ -258,10 +258,10 @@
         "season_id": 39139,
         "previous_matchday_id": "8042969",
         "current_matchday_id": "8050909",
-        "next_matchday_id": null,
+        "next_matchday_id": "8063847",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8042969",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050909",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8063847"
     },
     "copa_argentina": {
         "name": "Copa Argentina",
@@ -344,12 +344,12 @@
         "name": "International Friendlies",
         "competition_id": 24,
         "season_id": 39240,
-        "previous_matchday_id": "8016318",
-        "current_matchday_id": "8021730",
-        "next_matchday_id": "8045940",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8016318",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8021730",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8045940"
+        "previous_matchday_id": "8021730",
+        "current_matchday_id": "8045940",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8021730",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8045940",
+        "next_mixer_url": null
     },
     "brasileirão_série_c": {
         "name": "Brasileirão Série C",
@@ -432,12 +432,12 @@
         "name": "Liga 1",
         "competition_id": 148,
         "season_id": 39218,
-        "previous_matchday_id": "7995765",
-        "current_matchday_id": "7995766",
-        "next_matchday_id": "7995767",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995765",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995766",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995767"
+        "previous_matchday_id": "7995766",
+        "current_matchday_id": "7995767",
+        "next_matchday_id": "7995768",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995766",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995767",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995768"
     },
     "professional_football_league": {
         "name": "Professional Football League",

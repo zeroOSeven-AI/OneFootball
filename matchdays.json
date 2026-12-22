@@ -280,10 +280,10 @@
         "season_id": 39099,
         "previous_matchday_id": "8032481",
         "current_matchday_id": "8032482",
-        "next_matchday_id": null,
+        "next_matchday_id": "8064851",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8032481",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8032482",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8064851"
     },
     "türkiye_kupasi": {
         "name": "Türkiye Kupasi",

@@ -2535,10 +2535,10 @@
         "season_id": 39107,
         "previous_matchday_id": "8002553",
         "current_matchday_id": "8052053",
-        "next_matchday_id": null,
+        "next_matchday_id": "8065927",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8002553",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8052053",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8065927"
     },
     "beker_van_belgië": {
         "name": "Beker van België",

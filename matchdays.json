@@ -168,12 +168,12 @@
         "name": "Ledman LigaPro",
         "competition_id": 142,
         "season_id": 39317,
-        "previous_matchday_id": "7977741",
-        "current_matchday_id": "7977742",
-        "next_matchday_id": "7977743",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977741",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977742",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977743"
+        "previous_matchday_id": "7977742",
+        "current_matchday_id": "7977743",
+        "next_matchday_id": "7977744",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977742",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977743",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977744"
     },
     "brasileirão_série_b": {
         "name": "Brasileirão Série B",
@@ -1050,10 +1050,10 @@
         "season_id": 39314,
         "previous_matchday_id": "7983248",
         "current_matchday_id": "7983249",
-        "next_matchday_id": null,
+        "next_matchday_id": "8067099",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7983248",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7983249",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8067099"
     },
     "premier_division": {
         "name": "Premier Division",

@@ -3,23 +3,23 @@
         "name": "Premier League",
         "competition_id": 9,
         "season_id": 39301,
-        "previous_matchday_id": "7970665",
-        "current_matchday_id": "7970666",
-        "next_matchday_id": "7970667",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970665",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970666",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970667"
+        "previous_matchday_id": "7970666",
+        "current_matchday_id": "7970667",
+        "next_matchday_id": "7970668",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970666",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970667",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970668"
     },
     "bundesliga": {
         "name": "Bundesliga",
-        "competition_id": 1,
-        "season_id": 39285,
-        "previous_matchday_id": "7977453",
-        "current_matchday_id": "7977454",
-        "next_matchday_id": "7977455",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977453",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977454",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977455"
+        "competition_id": 26,
+        "season_id": 39297,
+        "previous_matchday_id": "7974250",
+        "current_matchday_id": "7974251",
+        "next_matchday_id": "7974252",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7974250",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7974251",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7974252"
     },
     "serie_a": {
         "name": "Serie A",
@@ -47,12 +47,12 @@
         "name": "Ligue 1 Uber Eats",
         "competition_id": 23,
         "season_id": 39245,
-        "previous_matchday_id": "7966139",
-        "current_matchday_id": "7966140",
-        "next_matchday_id": "7966141",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966139",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966140",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966141"
+        "previous_matchday_id": "7966140",
+        "current_matchday_id": "7966141",
+        "next_matchday_id": "7966142",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966140",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966141",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966142"
     },
     "liga_nos_portugal": {
         "name": "Liga NOS Portugal",
@@ -69,12 +69,12 @@
         "name": "Brasileirão Série A",
         "competition_id": 16,
         "season_id": 39222,
-        "previous_matchday_id": "7858061",
-        "current_matchday_id": "7858062",
-        "next_matchday_id": null,
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7858061",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7858062",
-        "next_mixer_url": null
+        "previous_matchday_id": null,
+        "current_matchday_id": "8063483",
+        "next_matchday_id": "8063484",
+        "previous_mixer_url": null,
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8063483",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8063484"
     },
     "russian_premier_league": {
         "name": "Russian Premier League",
@@ -102,12 +102,12 @@
         "name": "The Championship",
         "competition_id": 27,
         "season_id": 39305,
-        "previous_matchday_id": "7973715",
-        "current_matchday_id": "7973716",
-        "next_matchday_id": "7973717",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973715",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973716",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973717"
+        "previous_matchday_id": "7973716",
+        "current_matchday_id": "7973717",
+        "next_matchday_id": "7973718",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973716",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973717",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973718"
     },
     "2._bundesliga": {
         "name": "2. Bundesliga",
@@ -124,12 +124,12 @@
         "name": "Serie B",
         "competition_id": 30,
         "season_id": 39336,
-        "previous_matchday_id": "7987596",
-        "current_matchday_id": "7987597",
-        "next_matchday_id": "7987598",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7987596",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7987597",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7987598"
+        "previous_matchday_id": "7987597",
+        "current_matchday_id": "7987598",
+        "next_matchday_id": "7987599",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7987597",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7987598",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7987599"
     },
     "segunda_división": {
         "name": "Segunda División",
@@ -146,12 +146,12 @@
         "name": "Ligue 2",
         "competition_id": 29,
         "season_id": 39246,
-        "previous_matchday_id": "7966212",
-        "current_matchday_id": "7966213",
-        "next_matchday_id": "7966214",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966212",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966213",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966214"
+        "previous_matchday_id": "7966213",
+        "current_matchday_id": "7966214",
+        "next_matchday_id": "7966215",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966213",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966214",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966215"
     },
     "primera_b_nacional": {
         "name": "Primera B Nacional",
@@ -454,56 +454,56 @@
         "name": "Scottish Premiership",
         "competition_id": 39,
         "season_id": 39242,
-        "previous_matchday_id": "7970148",
-        "current_matchday_id": "7970149",
-        "next_matchday_id": "7970150",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970148",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970149",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970150"
+        "previous_matchday_id": "7970149",
+        "current_matchday_id": "7970150",
+        "next_matchday_id": "7970151",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970149",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970150",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970151"
     },
     "scottish_championship": {
         "name": "Scottish Championship",
         "competition_id": 98,
         "season_id": 39270,
-        "previous_matchday_id": "7970040",
-        "current_matchday_id": "7970041",
-        "next_matchday_id": "7970042",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970040",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970041",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970042"
+        "previous_matchday_id": "7970041",
+        "current_matchday_id": "7970042",
+        "next_matchday_id": "7970043",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970041",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970042",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970043"
     },
     "scottish_league_one": {
         "name": "Scottish League One",
         "competition_id": 99,
         "season_id": 39269,
-        "previous_matchday_id": "7970076",
-        "current_matchday_id": "7970077",
-        "next_matchday_id": "7970078",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970076",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970077",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970078"
+        "previous_matchday_id": "7970077",
+        "current_matchday_id": "7970078",
+        "next_matchday_id": "7970079",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970077",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970078",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970079"
     },
     "scottish_league_two": {
         "name": "Scottish League Two",
         "competition_id": 100,
         "season_id": 39271,
-        "previous_matchday_id": "7970111",
-        "current_matchday_id": "7970112",
-        "next_matchday_id": "7970113",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970111",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970112",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970113"
+        "previous_matchday_id": "7970112",
+        "current_matchday_id": "7970113",
+        "next_matchday_id": "7970114",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970112",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970113",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970114"
     },
     "scottish_cup": {
         "name": "Scottish Cup",
         "competition_id": 40,
         "season_id": 39075,
-        "previous_matchday_id": "8022551",
-        "current_matchday_id": "8032046",
-        "next_matchday_id": "8050417",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8022551",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8032046",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050417"
+        "previous_matchday_id": "8032046",
+        "current_matchday_id": "8050417",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8032046",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050417",
+        "next_mixer_url": null
     },
     "major_league_score": {
         "name": "Major League Score",
@@ -586,12 +586,12 @@
         "name": "A-League",
         "competition_id": 84,
         "season_id": 39061,
-        "previous_matchday_id": "7984201",
-        "current_matchday_id": "7984202",
-        "next_matchday_id": "7984203",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7984201",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7984202",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7984203"
+        "previous_matchday_id": "7984202",
+        "current_matchday_id": "7984203",
+        "next_matchday_id": "7984204",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7984202",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7984203",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7984204"
     },
     "torneo_apertura": {
         "name": "Torneo Apertura",
@@ -674,12 +674,12 @@
         "name": "Division 1A",
         "competition_id": 58,
         "season_id": 39244,
-        "previous_matchday_id": "7970321",
-        "current_matchday_id": "7970322",
-        "next_matchday_id": "7970323",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970321",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970322",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970323"
+        "previous_matchday_id": "7970322",
+        "current_matchday_id": "7970323",
+        "next_matchday_id": "7970324",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970322",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970323",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970324"
     },
     "persian_gulf_pro_league": {
         "name": "Persian Gulf Pro League",
@@ -718,12 +718,12 @@
         "name": "League One",
         "competition_id": 42,
         "season_id": 39304,
-        "previous_matchday_id": "7973759",
-        "current_matchday_id": "7973760",
-        "next_matchday_id": "7973761",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973759",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973760",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973761"
+        "previous_matchday_id": "7973760",
+        "current_matchday_id": "7973761",
+        "next_matchday_id": "7973762",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973760",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973761",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973762"
     },
     "meistriliiga": {
         "name": "Meistriliiga",
@@ -1048,12 +1048,12 @@
         "name": "Kategoria Superiore",
         "competition_id": 134,
         "season_id": 39314,
-        "previous_matchday_id": "7983247",
-        "current_matchday_id": "7983248",
-        "next_matchday_id": "7983249",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7983247",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7983248",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7983249"
+        "previous_matchday_id": "7983248",
+        "current_matchday_id": "7983249",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7983248",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7983249",
+        "next_mixer_url": null
     },
     "premier_division": {
         "name": "Premier Division",
@@ -1081,12 +1081,12 @@
         "name": "Liga de Fútbol de Primera División",
         "competition_id": 2716,
         "season_id": 39273,
-        "previous_matchday_id": "7966738",
-        "current_matchday_id": "7966739",
-        "next_matchday_id": "8053413",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966738",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966739",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8053413"
+        "previous_matchday_id": "7966737",
+        "current_matchday_id": "7966738",
+        "next_matchday_id": "7966739",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966737",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966738",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966739"
     },
     "peru_liga_1": {
         "name": "Peru Liga 1",
@@ -1257,12 +1257,12 @@
         "name": "Saudi Professional League",
         "competition_id": 111,
         "season_id": 39355,
-        "previous_matchday_id": "7988725",
-        "current_matchday_id": "7988726",
-        "next_matchday_id": "7988727",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988725",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988726",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988727"
+        "previous_matchday_id": "7988726",
+        "current_matchday_id": "7988727",
+        "next_matchday_id": "7988728",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988726",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988727",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7988728"
     },
     "canadian_premier_league": {
         "name": "Canadian Premier League",
@@ -1345,12 +1345,12 @@
         "name": "Liga de Ascenso",
         "competition_id": 203,
         "season_id": 39291,
-        "previous_matchday_id": "8042970",
-        "current_matchday_id": "8042971",
-        "next_matchday_id": "8061018",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8042970",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8042971",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8061018"
+        "previous_matchday_id": "8042971",
+        "current_matchday_id": "8061018",
+        "next_matchday_id": "8061019",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8042971",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8061018",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8061019"
     },
     "1._hnl": {
         "name": "1. HNL",
@@ -1457,10 +1457,10 @@
         "season_id": 39282,
         "previous_matchday_id": "8060601",
         "current_matchday_id": "8060602",
-        "next_matchday_id": null,
+        "next_matchday_id": "8066023",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8060601",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8060602",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8066023"
     },
     "botola": {
         "name": "Botola",
@@ -1488,12 +1488,12 @@
         "name": "League Two",
         "competition_id": 43,
         "season_id": 39303,
-        "previous_matchday_id": "7973805",
-        "current_matchday_id": "7973806",
-        "next_matchday_id": "7973807",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973805",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973806",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973807"
+        "previous_matchday_id": "7973806",
+        "current_matchday_id": "7973807",
+        "next_matchday_id": "7973808",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973806",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973807",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7973808"
     },
     "a_lyga": {
         "name": "A Lyga",

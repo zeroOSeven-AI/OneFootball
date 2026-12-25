@@ -58,12 +58,12 @@
         "name": "Liga NOS Portugal",
         "competition_id": 35,
         "season_id": 39316,
-        "previous_matchday_id": "7977707",
-        "current_matchday_id": "7977708",
-        "next_matchday_id": "7977709",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977707",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977708",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977709"
+        "previous_matchday_id": "7977708",
+        "current_matchday_id": "7977709",
+        "next_matchday_id": "7977710",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977708",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977709",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977710"
     },
     "brasileirão_série_a": {
         "name": "Brasileirão Série A",
@@ -291,10 +291,10 @@
         "season_id": 39369,
         "previous_matchday_id": "8036595",
         "current_matchday_id": "8052986",
-        "next_matchday_id": null,
+        "next_matchday_id": "8066988",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8036595",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8052986",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8066988"
     },
     "conmebol_world_cup_qualifying": {
         "name": "CONMEBOL World Cup Qualifying",
@@ -432,12 +432,12 @@
         "name": "Liga 1",
         "competition_id": 148,
         "season_id": 39218,
-        "previous_matchday_id": "7995766",
-        "current_matchday_id": "7995767",
-        "next_matchday_id": "7995768",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995766",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995767",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995768"
+        "previous_matchday_id": "7995767",
+        "current_matchday_id": "7995768",
+        "next_matchday_id": "7995769",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995767",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995768",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7995769"
     },
     "professional_football_league": {
         "name": "Professional Football League",
@@ -1081,12 +1081,12 @@
         "name": "Liga de Fútbol de Primera División",
         "competition_id": 2716,
         "season_id": 39273,
-        "previous_matchday_id": "7966737",
-        "current_matchday_id": "7966738",
-        "next_matchday_id": "7966739",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966737",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966738",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966739"
+        "previous_matchday_id": "7966738",
+        "current_matchday_id": "7966739",
+        "next_matchday_id": "8053413",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966738",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966739",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8053413"
     },
     "peru_liga_1": {
         "name": "Peru Liga 1",
@@ -1466,12 +1466,12 @@
         "name": "Botola",
         "competition_id": 186,
         "season_id": 39083,
-        "previous_matchday_id": "8047503",
-        "current_matchday_id": "8059861",
-        "next_matchday_id": "8059862",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8047503",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8059861",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8059862"
+        "previous_matchday_id": "8059861",
+        "current_matchday_id": "8059862",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8059861",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8059862",
+        "next_mixer_url": null
     },
     "k-league_2": {
         "name": "K-League 2",

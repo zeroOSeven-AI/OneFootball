@@ -36,12 +36,12 @@
         "name": "LaLiga",
         "competition_id": 10,
         "season_id": 39319,
-        "previous_matchday_id": "7976521",
-        "current_matchday_id": "7976522",
-        "next_matchday_id": "7976523",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976521",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976522",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976523"
+        "previous_matchday_id": "7976522",
+        "current_matchday_id": "7976523",
+        "next_matchday_id": "7976524",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976522",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976523",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976524"
     },
     "ligue_1_uber_eats": {
         "name": "Ligue 1 Uber Eats",
@@ -135,12 +135,12 @@
         "name": "Segunda División",
         "competition_id": 28,
         "season_id": 39320,
-        "previous_matchday_id": "7976561",
-        "current_matchday_id": "7976562",
-        "next_matchday_id": "7976563",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976561",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976562",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976563"
+        "previous_matchday_id": "7976562",
+        "current_matchday_id": "7976563",
+        "next_matchday_id": "7976564",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976562",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976563",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7976564"
     },
     "ligue_2": {
         "name": "Ligue 2",

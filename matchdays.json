@@ -1083,10 +1083,10 @@
         "season_id": 39273,
         "previous_matchday_id": "7966738",
         "current_matchday_id": "7966739",
-        "next_matchday_id": "8053413",
+        "next_matchday_id": "8068744",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966738",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7966739",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8053413"
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8068744"
     },
     "peru_liga_1": {
         "name": "Peru Liga 1",

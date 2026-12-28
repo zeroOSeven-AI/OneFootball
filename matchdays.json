@@ -12,14 +12,14 @@
     },
     "bundesliga": {
         "name": "Bundesliga",
-        "competition_id": 26,
-        "season_id": 39297,
-        "previous_matchday_id": "7974250",
-        "current_matchday_id": "7974251",
-        "next_matchday_id": "7974252",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7974250",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7974251",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7974252"
+        "competition_id": 1,
+        "season_id": 39285,
+        "previous_matchday_id": "7977453",
+        "current_matchday_id": "7977454",
+        "next_matchday_id": "7977455",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977453",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977454",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977455"
     },
     "serie_a": {
         "name": "Serie A",
@@ -1468,10 +1468,10 @@
         "season_id": 39083,
         "previous_matchday_id": "8059861",
         "current_matchday_id": "8059862",
-        "next_matchday_id": null,
+        "next_matchday_id": "8068505",
         "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8059861",
         "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8059862",
-        "next_mixer_url": null
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8068505"
     },
     "k-league_2": {
         "name": "K-League 2",

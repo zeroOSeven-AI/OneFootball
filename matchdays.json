@@ -2060,12 +2060,12 @@
         "name": "Campeonato Gaúcho",
         "competition_id": 163,
         "season_id": 39161,
-        "previous_matchday_id": "7949832",
-        "current_matchday_id": "7913982",
-        "next_matchday_id": null,
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7949832",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7913982",
-        "next_mixer_url": null
+        "previous_matchday_id": null,
+        "current_matchday_id": "8056279",
+        "next_matchday_id": "8056280",
+        "previous_mixer_url": null,
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8056279",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8056280"
     },
     "maranhense": {
         "name": "Maranhense",
@@ -2126,12 +2126,12 @@
         "name": "Mineiro",
         "competition_id": 198,
         "season_id": 39146,
-        "previous_matchday_id": "7917447",
-        "current_matchday_id": "7917448",
-        "next_matchday_id": null,
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7917447",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7917448",
-        "next_mixer_url": null
+        "previous_matchday_id": null,
+        "current_matchday_id": "8045045",
+        "next_matchday_id": "8045046",
+        "previous_mixer_url": null,
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8045045",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8045046"
     },
     "piauiense": {
         "name": "Piauiense",
@@ -2225,12 +2225,12 @@
         "name": "Campeonato Carioca",
         "competition_id": 162,
         "season_id": 39126,
-        "previous_matchday_id": "7917317",
-        "current_matchday_id": "7949815",
-        "next_matchday_id": null,
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7917317",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7949815",
-        "next_mixer_url": null
+        "previous_matchday_id": null,
+        "current_matchday_id": "8050798",
+        "next_matchday_id": "8050799",
+        "previous_mixer_url": null,
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050798",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8050799"
     },
     "gaúcho_2": {
         "name": "Gaúcho 2",

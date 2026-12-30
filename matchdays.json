@@ -2478,12 +2478,12 @@
         "name": "KNVB Beker",
         "competition_id": 105,
         "season_id": 39358,
-        "previous_matchday_id": "8017547",
-        "current_matchday_id": "8034209",
-        "next_matchday_id": "8053072",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8017547",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8034209",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8053072"
+        "previous_matchday_id": "8034209",
+        "current_matchday_id": "8053072",
+        "next_matchday_id": null,
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8034209",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8053072",
+        "next_mixer_url": null
     },
     "copa_de_la_reina": {
         "name": "Copa de la Reina",

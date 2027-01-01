@@ -58,12 +58,12 @@
         "name": "Liga NOS Portugal",
         "competition_id": 35,
         "season_id": 39316,
-        "previous_matchday_id": "7977708",
-        "current_matchday_id": "7977709",
-        "next_matchday_id": "7977710",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977708",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977709",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977710"
+        "previous_matchday_id": "7977709",
+        "current_matchday_id": "7977710",
+        "next_matchday_id": "7977711",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977709",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977710",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7977711"
     },
     "brasileirão_série_a": {
         "name": "Brasileirão Série A",
@@ -454,12 +454,12 @@
         "name": "Scottish Premiership",
         "competition_id": 39,
         "season_id": 39242,
-        "previous_matchday_id": "7970150",
-        "current_matchday_id": "7970151",
-        "next_matchday_id": "7970152",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970150",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970151",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970152"
+        "previous_matchday_id": "7970151",
+        "current_matchday_id": "7970152",
+        "next_matchday_id": "7970153",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970151",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970152",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/7970153"
     },
     "scottish_championship": {
         "name": "Scottish Championship",
@@ -1455,12 +1455,12 @@
         "name": "Liga MX Femenil",
         "competition_id": 2733,
         "season_id": 39282,
-        "previous_matchday_id": "8060601",
-        "current_matchday_id": "8060602",
-        "next_matchday_id": "8066023",
-        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8060601",
-        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8060602",
-        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8066023"
+        "previous_matchday_id": "8060602",
+        "current_matchday_id": "8066023",
+        "next_matchday_id": "8066024",
+        "previous_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8060602",
+        "current_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8066023",
+        "next_mixer_url": "https://api.onefootball.com/scores-mixer/v1/en/cn/matchdays/8066024"
     },
     "botola": {
         "name": "Botola",
